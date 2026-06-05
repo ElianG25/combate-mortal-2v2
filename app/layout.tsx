@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import './globals.css'
 
-const siteUrl = 'https://combate-mortal-2v2.vercel.app'
+const siteUrl = 'https://combate-mortal-2vs2.vercel.app'
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -56,4 +56,16 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+}
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode
+}>) {
+  return (
+    <html lang="es">
+      <body>{children}</body>
+    </html>
+  )
 }
